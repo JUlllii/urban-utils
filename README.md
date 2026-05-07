@@ -26,3 +26,6 @@ print(normalize([0, 5, 10]))
 ## Ссылка на пакет
 
 https://pypi.org/project/urban-utils/
+
+## Версия
+0.1.1
